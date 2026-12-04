@@ -64,6 +64,12 @@ footer:
     - label: "Facebook"
       icon: "fab fa-fw fa-facebook"
       url: "https://www.facebook.com/cedito.eu"
+    - label: "Termeni și condiții"
+      icon: "fas fa-file-contract"
+      url: "/termeni-si-conditii/"
+    - label: "Politica de confidențialitate"
+      icon: "fas fa-user-shield"
+      url: "/politica-de-confidentialitate/"
 
 defaults:
   # _pages
