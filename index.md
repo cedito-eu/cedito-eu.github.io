@@ -1,41 +1,68 @@
 ---
-layout: single
-title: "Bine ați venit pe site-ul oficial al Asociației CEDITO!"
+layout: splash
+title: "Asociația CEDITO"
 permalink: /
-author_profile: false
+header:
+  overlay_color: "#172d3d"
+  overlay_filter: "0.35"
+  caption: "Educația creează posibilități."
+excerpt: "Un spațiu pentru idei, inițiativă și dezvoltare prin învățare."
 ---
 
-Asociația CEDITO este o organizație neguvernamentală, independentă și nonprofit, cu personalitate juridică română, înființată în conformitate cu prevederile Ordonanței Guvernului nr. 26/2000.
+# Ideile au nevoie de spațiu ca să devină posibilități.
 
-Asociația își desfășoară activitatea în România, urmărind realizarea scopului și obiectivelor prevăzute în statutul propriu, prin proiecte, programe, activități și parteneriate.
+Nu toate lucrurile importante se învață într-o sală de clasă. Unele apar atunci când cineva are ocazia să experimenteze, să pună întrebări, să construiască, să greșească și să încerce din nou.
 
-Prin activitatea sa, Asociația CEDITO urmărește să contribuie la dezvoltarea societății civile și la realizarea unor inițiative cu impact pozitiv în comunitate.
+Credem că educația înseamnă mai mult decât acumularea de informații. Înseamnă curiozitate, capacitatea de a gândi independent, deschiderea către idei noi și curajul de a transforma cunoștințele în inițiative.
 
-# Misiunea noastră
+**CEDITO pornește de la această perspectivă: dezvoltarea oamenilor are nevoie de oportunități, nu doar de informații.**
 
-Misiunea Asociației CEDITO este de a pune în practică obiectivele sale statutare prin inițiative nonprofit, colaborări și proiecte dedicate comunității.
+---
 
+## Dincolo de educația formală
 
-# Cine suntem noi
+Lumea se schimbă, iar competențele necesare pentru a înțelege și influența această schimbare evoluează permanent.
 
-Asociația CEDITO, denumită în continuare drept „Asociația”, este o organizație non-profit cu personalitate juridică în România. Datele noastre de identificare sunt după cum urmează:
-* **Denumire**: Asociația CEDITO
-* **Sediu social**: Str. Principală, nr. 159, Sat Hințești, Com. Moșoaia, 117509, jud. Argeș
-* **C.I.F.**: 55945770
-* **C.I.F. Intracomunitar**: RO XXXXXXXX
-* **Număr de înregistrare în Registrul Național al Asociaților ([RNONG](https://rnong.just.ro/))**: 4372/A/2026
-* **Număr de înregistrare în Registrul Asociațiilor aflat la Grefa Judecătoriei Pitești**: 78/RA/2026
+Tehnologia modifică felul în care comunicăm, lucrăm și învățăm. Creativitatea devine esențială pentru găsirea unor soluții noi. Capacitatea de colaborare și comunicare face diferența între simpla deținere a unor cunoștințe și folosirea lor cu sens.
 
-Asociația operează în conformitate cu prevederile OG nr. 26/2000, fiindu-i acordată personalitatea juridică de către Judecătoria Pitești în dosarul 22931/280/2026.
+De aceea, privim educația ca pe un proces continuu, care conectează cunoașterea cu experiența și teoria cu aplicarea practică.
 
-# Donează și tu!
+## Un potențial care merită descoperit
 
-Donațiile în scop caritabil pot fi primite în contul nostru bancar:
-* Titular cont: Asociația CEDITO
-* IBAN: ROXX RNCB XXXX XXXX XXXX XXXX
-* BIC/SWIFT: RNCB ROBU
-* Valută cont: RON
+Fiecare persoană are interese, aptitudini și ritmuri proprii de dezvoltare. Uneori, ceea ce lipsește nu este capacitatea, ci ocazia de a o descoperi și valorifica.
 
-# Contact
+Ne interesează în mod special crearea unor contexte în care tinerii să poată:
 
-Pentru a lua legătura cu Asociația noastră ne puteți trimite un e-mail la [contact@cedito.eu](mailto:contact@cedito.eu)
+- să exploreze domenii și idei noi;
+- să își testeze cunoștințele în situații practice;
+- să își dezvolte gândirea critică și creativitatea;
+- să își descopere și să își valorifice aptitudinile;
+- să învețe să comunice și să colaboreze;
+- să transforme interesul personal în inițiativă.
+
+Nu privim aceste lucruri ca pe rezultate care apar automat, ci ca pe procese care trebuie încurajate și susținute.
+
+## Cunoașterea devine mai valoroasă atunci când este împărtășită
+
+O comunitate se dezvoltă atunci când oamenii au acces la resurse, pot face schimb de idei și găsesc oportunități de colaborare.
+
+Educația, cultura și tehnologia nu ar trebui să funcționeze în compartimente separate. Împreună, ele pot crea experiențe relevante și pot deschide drumuri către noi forme de exprimare, înțelegere și participare.
+
+Ne dorim să contribuim la construirea unor punți între oameni, idei și oportunități.
+
+## Învățarea nu are un punct final
+
+Nu există un moment în care cineva a învățat suficient. Există mereu perspective noi, întrebări care merită explorate și competențe care pot fi dezvoltate.
+
+Această convingere stă la baza modului în care privim educația și rolul pe care ne propunem să îl avem în comunitate.
+
+---
+
+## O idee poate fi începutul unei colaborări
+
+Credem în inițiativele care aduc valoare, în schimbul de cunoștințe și în colaborările construite în jurul unor obiective comune.
+
+Dacă împărtășiți interesul pentru educație, creativitate, cultură sau dezvoltarea competențelor digitale, vă invităm să descoperiți Asociația CEDITO.
+
+[Descoperiți asociația](/despre-noi/){: .btn .btn--primary}
+[Luați legătura cu noi](/contact/){: .btn .btn--inverse}
