@@ -1,4 +1,9 @@
-# Bine ați venit pe site-ul oficial al Asociației CEDITO!
+---
+layout: single
+title: "Bine ați venit pe site-ul oficial al Asociației CEDITO!"
+permalink: /
+author_profile: false
+---
 
 Asociația CEDITO este o organizație neguvernamentală, independentă și nonprofit, cu personalitate juridică română, înființată în conformitate cu prevederile Ordonanței Guvernului nr. 26/2000.
 
