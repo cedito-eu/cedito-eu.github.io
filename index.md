@@ -3,7 +3,7 @@ layout: splash
 title: "Asociația CEDITO"
 permalink: /
 header:
-  overlay_color: "#172d3d"
+  overlay_color: "#0b3197"
   overlay_filter: "0.35"
   caption: "Educația creează posibilități."
 excerpt: "Un spațiu pentru idei, inițiativă și dezvoltare prin învățare."
