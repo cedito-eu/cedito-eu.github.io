@@ -31,11 +31,9 @@ Activitatea Asociației CEDITO include:
 - Dezvoltarea parteneriatelor cu instituții de învățământ și alte organizații;
 - Susținerea inițiativelor care contribuie la dezvoltarea comunității.
 
-## Identitatea juridică
+## Date de identificare
 
 Asociația CEDITO este persoană juridică română, constituită în baza Ordonanței Guvernului nr. 26/2000 privind asociațiile și fundațiile.
-
-Date de identificare:
 
 - Denumire: Asociația CEDITO
 - CIF: 55945770
@@ -44,3 +42,14 @@ Date de identificare:
 - Sediu social: Str. Principală nr. 159, sat Hințești, comuna Moșoaia, județul Argeș, România
 - E-mail: contact@cedito.eu
 - Website: https://www.cedito.eu
+
+# Susține CEDITO
+
+Acceptăm donații direct de la persoane fizice în contul nostru bancar:
+- Titluar cont: Asociația CEDITO
+- IBAN:RO28 RNCB 0302 1883 3957 0001
+- BIC/SWIFT: RNCBROBU
+- Valută: RON
+
+Toate donațiile ne ajută să susținem educația, digitalizarea și cultura în România! 🇷🇴
+
