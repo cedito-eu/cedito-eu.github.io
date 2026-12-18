@@ -37,6 +37,7 @@ Asociația CEDITO este persoană juridică română, constituită în baza Ordon
 
 - Denumire: Asociația CEDITO
 - CIF: 55945770
+- Cod TVA Intracomunitar: RO 56062009
 - Număr de înregistrare în Registrul Național ONG: 4372/A/2026
 - Număr de înregistrare în Registrul Asociațiilor: 78/RA/2026
 - Sediu social: Str. Principală nr. 159, sat Hințești, comuna Moșoaia, județul Argeș, România
