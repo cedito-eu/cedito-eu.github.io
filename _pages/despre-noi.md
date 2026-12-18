@@ -47,9 +47,10 @@ Asociația CEDITO este persoană juridică română, constituită în baza Ordon
 
 Acceptăm donații direct de la persoane fizice în contul nostru bancar:
 - Titluar cont: Asociația CEDITO
-- IBAN:RO28 RNCB 0302 1883 3957 0001
+- IBAN: RO28 RNCB 0302 1883 3957 0001
 - BIC/SWIFT: RNCBROBU
 - Valută: RON
+- Denumira Bancă: Banca Comericală Română (BCR)
 
 Toate donațiile ne ajută să susținem educația, digitalizarea și cultura în România! 🇷🇴
 
