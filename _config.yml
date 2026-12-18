@@ -73,8 +73,6 @@ footer:
       icon: "fas fa-user-shield"
       url: "/politica-de-confidentialitate/"
 
-copyright: "© 2026 - {{ site.time | date: '%Y' }} Asociația CEDITO. Toate drepturile rezervate."
-
 defaults:
   # _pages
   - scope:
